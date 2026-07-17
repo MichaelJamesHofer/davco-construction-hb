@@ -30,7 +30,7 @@ test("includes every file required by GitHub Pages", async () => {
     access(new URL("404.html", outputRoot)),
     access(new URL("CNAME", outputRoot)),
     access(new URL(".nojekyll", outputRoot)),
-    access(new URL("davco-logo.webp", outputRoot)),
+    access(new URL("davco-logo.png", outputRoot)),
     access(new URL("hero-coastal-build.webp", outputRoot)),
     access(new URL("service-remodel.webp", outputRoot)),
     access(new URL("service-full-build.webp", outputRoot)),

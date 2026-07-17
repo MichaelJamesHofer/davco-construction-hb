@@ -12,7 +12,7 @@ export default function Home() {
       email: "hello@davcoconstructionhb.com",
       contactType: "project inquiries",
     },
-    image: "https://davcoconstructionhb.com/davco-logo.webp",
+    image: "https://davcoconstructionhb.com/davco-logo.png",
     areaServed: [
       { "@type": "City", name: "Huntington Beach" },
       { "@type": "AdministrativeArea", name: "Orange County, California" },
@@ -40,9 +40,9 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Davco Construction home">
           <img
-            src="/davco-logo.webp"
-            width="297"
-            height="177"
+            src="/davco-logo.png"
+            width="1080"
+            height="715"
             alt="Davco Construction"
           />
         </a>
@@ -345,7 +345,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="content-wrap footer-main">
           <a className="footer-brand" href="#top" aria-label="Back to top">
-            <img src="/davco-logo.webp" width="297" height="177" alt="Davco Construction" />
+            <img src="/davco-logo.png" width="1080" height="715" alt="Davco Construction" />
           </a>
           <p>Residential and commercial construction built with care in Huntington Beach, California.</p>
           <a href="https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=825241" target="_blank" rel="noreferrer">
