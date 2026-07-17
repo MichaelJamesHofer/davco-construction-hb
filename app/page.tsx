@@ -1,4 +1,5 @@
 import MobileNav from "./mobile-nav";
+import ParallaxController from "./parallax-controller";
 import SectionScroller from "./section-scroller";
 
 export default function Home() {
@@ -43,6 +44,7 @@ export default function Home() {
       </a>
 
       <SectionScroller />
+      <ParallaxController />
 
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Davco Construction home" data-scroll-link>
@@ -64,7 +66,7 @@ export default function Home() {
       </header>
 
       <main id="main-content" tabIndex={-1}>
-        <section className="hero parallax" id="top" aria-labelledby="hero-title">
+        <section className="hero parallax" id="top" aria-labelledby="hero-title" data-parallax>
           <div className="hero-shade" aria-hidden="true" />
           <div className="hero-content content-wrap">
             <p className="eyebrow hero-eyebrow">
@@ -203,7 +205,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="statement parallax-concrete" aria-label="Davco Construction standard">
+        <section className="statement parallax-concrete" aria-label="Davco Construction standard" data-parallax>
           <div className="statement-shade" aria-hidden="true" />
           <div className="content-wrap statement-content">
             <p className="eyebrow">The Davco standard</p>

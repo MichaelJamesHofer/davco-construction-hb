@@ -164,17 +164,27 @@ img {
 .hero {
   position: relative;
   min-height: 100svh;
+  overflow: hidden;
   isolation: isolate;
   background-color: #151515;
-  background-image: url("/hero-coastal-build.webp");
-  background-position: center;
-  background-size: cover;
   color: #fff;
 }
 
-.parallax,
-.parallax-concrete {
-  background-attachment: fixed;
+.hero::before,
+.statement::before {
+  position: absolute;
+  z-index: -2;
+  inset: -12% 0;
+  background-position: center;
+  background-size: cover;
+  content: "";
+  pointer-events: none;
+  transform: translate3d(0, var(--parallax-y, 0), 0);
+  will-change: transform;
+}
+
+.hero::before {
+  background-image: url("/hero-coastal-build.webp");
 }
 
 .hero-shade {
@@ -496,12 +506,14 @@ img {
 .statement {
   position: relative;
   min-height: 88svh;
+  overflow: hidden;
   isolation: isolate;
   background-color: #1c1c1c;
-  background-image: url("/service-concrete.webp");
-  background-position: center;
-  background-size: cover;
   color: #fff;
+}
+
+.statement::before {
+  background-image: url("/service-concrete.webp");
 }
 
 .statement-shade {
@@ -1183,6 +1195,9 @@ img {
 
   .hero {
     min-height: max(720px, 100svh);
+  }
+
+  .hero::before {
     background-position: 62% center;
   }
 
@@ -1367,9 +1382,11 @@ img {
 }
 
 @media (hover: none), (max-width: 960px) {
-  .parallax,
-  .parallax-concrete {
-    background-attachment: scroll;
+  .hero::before,
+  .statement::before {
+    inset: 0;
+    transform: none;
+    will-change: auto;
   }
 }
 
@@ -1383,5 +1400,12 @@ img {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .hero::before,
+  .statement::before {
+    inset: 0;
+    transform: none;
+    will-change: auto;
   }
 }
