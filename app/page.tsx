@@ -78,8 +78,9 @@ export default function Home() {
             </h1>
             <p className="hero-copy">
               Residential and commercial projects—from remodels and full builds
-              to concrete work—managed with care, clear communication, and a
-              standard that does not move.
+              to custom concrete and hardscapes, including stamped finishes and
+              pavers—managed with care, clear communication, and an unwavering
+              standard.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#contact" data-scroll-link>
@@ -193,11 +194,11 @@ export default function Home() {
               <div className="service-content">
                 <span className="service-number">04</span>
                 <div>
-                  <h3>Concrete Work</h3>
+                  <h3>Custom Concrete &amp; Hardscapes</h3>
                   <p>
-                    Foundations, flatwork, walls, steps, and architectural
-                    concrete for residential and commercial projects—built for
-                    the long haul.
+                    Foundations, flatwork, walls, stamped finishes, and pavers
+                    for residential and commercial projects—built for the long
+                    haul.
                   </p>
                 </div>
               </div>

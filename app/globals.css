@@ -513,7 +513,7 @@ img {
 }
 
 .statement::before {
-  background-image: url("/service-concrete.webp");
+  background-image: url("/statement-build.webp");
 }
 
 .statement-shade {

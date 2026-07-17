@@ -18,6 +18,9 @@ test("exports the finished Davco site as static HTML", async () => {
   assert.match(html, /https:\/\/formsubmit\.co\/dave@davcoconstructionhb\.com/);
   assert.match(html, /name="_cc" value="hello@davcoconstructionhb\.com"/);
   assert.match(html, /Residential and commercial projects/);
+  assert.match(html, /custom concrete and hardscapes/i);
+  assert.match(html, /stamped finishes and/);
+  assert.match(html, /pavers/);
   assert.match(html, /residential and commercial construction/i);
   assert.match(html, /Commercial Construction and Tenant Improvements/);
   assert.match(html, /Residential Remodeling and Additions/);
@@ -44,6 +47,7 @@ test("includes every file required by GitHub Pages", async () => {
     access(new URL("service-full-build.webp", outputRoot)),
     access(new URL("service-commercial.webp", outputRoot)),
     access(new URL("service-concrete.webp", outputRoot)),
+    access(new URL("statement-build.webp", outputRoot)),
     access(new URL("og.png", outputRoot)),
   ]);
 
