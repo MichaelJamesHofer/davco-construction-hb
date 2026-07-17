@@ -17,10 +17,15 @@ test("exports the finished Davco site as static HTML", async () => {
   assert.match(html, /dave@davcoconstructionhb\.com/);
   assert.match(html, /https:\/\/formsubmit\.co\/dave@davcoconstructionhb\.com/);
   assert.match(html, /name="_cc" value="hello@davcoconstructionhb\.com"/);
-  assert.match(html, /Commercial construction/);
+  assert.match(html, /Residential and commercial projects/);
+  assert.match(html, /residential and commercial construction/i);
+  assert.match(html, /Commercial Construction and Tenant Improvements/);
+  assert.match(html, /Residential Remodeling and Additions/);
+  assert.doesNotMatch(html, /Call Davco/);
   assert.match(html, /aria-controls="mobile-primary-nav"/);
   assert.match(html, /aria-label="Mobile navigation"/);
   assert.match(html, /Call \(714\) 757-4296/);
+  assert.match(html, /href="#services" data-scroll-link/);
   assert.match(html, /service-remodel/);
   assert.match(html, /service-full-build\.webp|service-build/);
   assert.match(html, /service-concrete/);

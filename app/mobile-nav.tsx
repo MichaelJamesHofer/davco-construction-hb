@@ -72,7 +72,7 @@ export default function MobileNav() {
           <p>Navigate</p>
           <div className="mobile-menu-links">
             {navigation.map((item) => (
-              <a key={item.href} href={item.href} onClick={closeMenu}>
+              <a key={item.href} href={item.href} onClick={closeMenu} data-scroll-link>
                 <span>{item.number}</span>
                 <strong>{item.label}</strong>
                 <span aria-hidden="true">↘</span>

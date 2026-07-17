@@ -1,4 +1,5 @@
 import MobileNav from "./mobile-nav";
+import SectionScroller from "./section-scroller";
 
 export default function Home() {
   const businessSchema = {
@@ -15,6 +16,8 @@ export default function Home() {
       contactType: "project inquiries",
     },
     image: "https://davcoconstructionhb.com/davco-logo.png",
+    description:
+      "Licensed and bonded general contractor for residential and commercial construction throughout Huntington Beach and Orange County.",
     areaServed: [
       { "@type": "City", name: "Huntington Beach" },
       { "@type": "AdministrativeArea", name: "Orange County, California" },
@@ -26,10 +29,10 @@ export default function Home() {
       addressCountry: "US",
     },
     makesOffer: [
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Commercial Construction" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Residential Remodeling" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom Home Construction" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Concrete Construction" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Commercial Construction and Tenant Improvements" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Residential Remodeling and Additions" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Ground-Up Residential Construction" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Residential and Commercial Concrete Construction" } },
     ],
   };
 
@@ -39,8 +42,10 @@ export default function Home() {
         Skip to content
       </a>
 
+      <SectionScroller />
+
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Davco Construction home">
+        <a className="brand" href="#top" aria-label="Davco Construction home" data-scroll-link>
           <img
             src="/davco-logo.png"
             width="1080"
@@ -50,15 +55,10 @@ export default function Home() {
         </a>
 
         <nav className="desktop-nav" aria-label="Primary navigation">
-          <a href="#services">Services</a>
-          <a href="#approach">Approach</a>
-          <a href="#contact">Contact</a>
+          <a href="#services" data-scroll-link>Services</a>
+          <a href="#approach" data-scroll-link>Approach</a>
+          <a href="#contact" data-scroll-link>Contact</a>
         </nav>
-
-        <a className="header-call" href="tel:+17147574296" aria-label="Call Davco Construction at 714 757 4296">
-          <span>Call Davco</span>
-          <span aria-hidden="true">↗</span>
-        </a>
 
         <MobileNav />
       </header>
@@ -75,16 +75,16 @@ export default function Home() {
               <span>Make it last.</span>
             </h1>
             <p className="hero-copy">
-              Commercial construction, remodels, full builds, and concrete
-              work—managed with care, clear communication, and a standard that
-              does not move.
+              Residential and commercial projects—from remodels and full builds
+              to concrete work—managed with care, clear communication, and a
+              standard that does not move.
             </p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#contact">
+              <a className="button button-primary" href="#contact" data-scroll-link>
                 Start a project
                 <span aria-hidden="true">↓</span>
               </a>
-              <a className="text-link" href="#services">
+              <a className="text-link" href="#services" data-scroll-link>
                 Explore our work
                 <span aria-hidden="true">↓</span>
               </a>
@@ -133,9 +133,9 @@ export default function Home() {
               <h2 id="services-title">Work that earns<br />its place.</h2>
             </div>
             <p>
-              From commercial spaces and complete builds to the room you use
-              every day, every detail should feel considered, durable, and
-              complete.
+              Across commercial construction, residential remodels and full
+              builds, and concrete work, every detail should feel considered,
+              durable, and complete.
             </p>
           </div>
 
@@ -161,7 +161,7 @@ export default function Home() {
               <div className="service-content">
                 <span className="service-number">02</span>
                 <div>
-                  <h3>Remodels</h3>
+                  <h3>Residential Remodels</h3>
                   <p>
                     Kitchens, baths, additions, and whole-home transformations
                     designed around the way you actually live.
@@ -194,7 +194,8 @@ export default function Home() {
                   <h3>Concrete Work</h3>
                   <p>
                     Foundations, flatwork, walls, steps, and architectural
-                    concrete built for the long haul.
+                    concrete for residential and commercial projects—built for
+                    the long haul.
                   </p>
                 </div>
               </div>
@@ -273,11 +274,12 @@ export default function Home() {
             </div>
           </div>
 
-          <form
-            className="contact-form content-wrap"
-            action="https://formsubmit.co/dave@davcoconstructionhb.com"
-            method="POST"
-          >
+          <div className="contact-form-band">
+            <form
+              className="contact-form content-wrap"
+              action="https://formsubmit.co/dave@davcoconstructionhb.com"
+              method="POST"
+            >
             <input type="hidden" name="_subject" value="New Davco project inquiry" />
             <input type="hidden" name="_cc" value="hello@davcoconstructionhb.com" />
             <input type="hidden" name="_template" value="table" />
@@ -315,10 +317,10 @@ export default function Home() {
                   <span>Project type *</span>
                   <select name="project_type" defaultValue="" required>
                     <option value="" disabled>Select one</option>
-                    <option>Commercial construction</option>
-                    <option>Residential remodel</option>
-                    <option>Full residential build</option>
-                    <option>Concrete work</option>
+                    <option>Commercial construction or tenant improvement</option>
+                    <option>Residential remodel or addition</option>
+                    <option>Ground-up residential build</option>
+                    <option>Concrete work — residential or commercial</option>
                     <option>Other</option>
                   </select>
                 </label>
@@ -342,13 +344,14 @@ export default function Home() {
                 </button>
               </div>
             </div>
-          </form>
+            </form>
+          </div>
         </section>
       </main>
 
       <footer className="site-footer">
         <div className="content-wrap footer-main">
-          <a className="footer-brand" href="#top" aria-label="Back to top">
+          <a className="footer-brand" href="#top" aria-label="Back to top" data-scroll-link>
             <img src="/davco-logo.png" width="1080" height="715" alt="Davco Construction" />
           </a>
           <p>Residential and commercial construction built with care in Huntington Beach, California.</p>

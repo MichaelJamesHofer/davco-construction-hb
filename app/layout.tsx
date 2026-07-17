@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s | Davco Construction",
   },
   description:
-    "Licensed and bonded Huntington Beach general contractor specializing in commercial construction, remodels, full builds, and concrete work.",
+    "Licensed and bonded Huntington Beach general contractor for residential and commercial construction, remodels, full builds, and concrete work throughout Orange County.",
   applicationName: "Davco Construction",
   alternates: { canonical: "/" },
   icons: {
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     url: "/",
     siteName: "Davco Construction",
     title: "Davco Construction | Build It Right. Make It Last.",
-    description: "Commercial construction, remodels, full builds, and concrete work in Huntington Beach and Orange County.",
+    description: "Residential and commercial construction, remodels, full builds, and concrete work in Huntington Beach and throughout Orange County.",
     images: [
       {
         url: "/og.png",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Davco Construction | Build It Right. Make It Last.",
-    description: "Commercial construction, remodels, full builds, and concrete work in Huntington Beach and Orange County.",
+    description: "Residential and commercial construction, remodels, full builds, and concrete work in Huntington Beach and throughout Orange County.",
     images: ["/og.png"],
   },
 };
