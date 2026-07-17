@@ -1,3 +1,5 @@
+import MobileNav from "./mobile-nav";
+
 export default function Home() {
   const businessSchema = {
     "@context": "https://schema.org",
@@ -57,9 +59,11 @@ export default function Home() {
           <span>Call Davco</span>
           <span aria-hidden="true">↗</span>
         </a>
+
+        <MobileNav />
       </header>
 
-      <main id="main-content">
+      <main id="main-content" tabIndex={-1}>
         <section className="hero parallax" id="top" aria-labelledby="hero-title">
           <div className="hero-shade" aria-hidden="true" />
           <div className="hero-content content-wrap">

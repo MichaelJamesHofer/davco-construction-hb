@@ -18,6 +18,9 @@ test("exports the finished Davco site as static HTML", async () => {
   assert.match(html, /https:\/\/formsubmit\.co\/dave@davcoconstructionhb\.com/);
   assert.match(html, /name="_cc" value="hello@davcoconstructionhb\.com"/);
   assert.match(html, /Commercial construction/);
+  assert.match(html, /aria-controls="mobile-primary-nav"/);
+  assert.match(html, /aria-label="Mobile navigation"/);
+  assert.match(html, /Call \(714\) 757-4296/);
   assert.match(html, /service-remodel/);
   assert.match(html, /service-full-build\.webp|service-build/);
   assert.match(html, /service-concrete/);
