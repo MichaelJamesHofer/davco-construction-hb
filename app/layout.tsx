@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s | Davco Construction",
   },
   description:
-    "Licensed and bonded Huntington Beach general contractor for residential and commercial construction, remodels, full builds, and concrete work throughout Orange County.",
+    "Licensed California General Contractor, CSLB #825241, for residential and commercial construction, remodels, full builds, and concrete work throughout Orange County.",
   applicationName: "Davco Construction",
   alternates: { canonical: "/" },
   icons: {

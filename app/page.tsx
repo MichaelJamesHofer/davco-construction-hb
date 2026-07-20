@@ -6,7 +6,7 @@ export default function Home() {
   const businessSchema = {
     "@context": "https://schema.org",
     "@type": "GeneralContractor",
-    name: "Davco Construction",
+    name: "Davco Construction Co",
     url: "https://davcoconstructionhb.com",
     telephone: "+1-714-757-4296",
     email: "hello@davcoconstructionhb.com",
@@ -18,15 +18,17 @@ export default function Home() {
     },
     image: "https://davcoconstructionhb.com/davco-logo.png",
     description:
-      "Licensed and bonded general contractor for residential and commercial construction throughout Huntington Beach and Orange County.",
+      "Licensed California General Contractor, CSLB #825241, serving residential and commercial clients throughout Huntington Beach and Orange County.",
     areaServed: [
       { "@type": "City", name: "Huntington Beach" },
       { "@type": "AdministrativeArea", name: "Orange County, California" },
     ],
     address: {
       "@type": "PostalAddress",
+      streetAddress: "18766 Club Lane",
       addressLocality: "Huntington Beach",
       addressRegion: "CA",
+      postalCode: "92648",
       addressCountry: "US",
     },
     makesOffer: [
@@ -97,11 +99,20 @@ export default function Home() {
           <div className="hero-proof" aria-label="Contractor credentials">
             <div>
               <span className="proof-label">California</span>
-              <strong>License #825241</strong>
+              <strong>Licensed General Contractor</strong>
             </div>
             <div>
-              <span className="proof-label">Qualified</span>
-              <strong>Licensed &amp; Bonded</strong>
+              <span className="proof-label">CSLB</span>
+              <strong>
+                <a
+                  href="https://cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=825241"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Verify Davco Construction license 825241 with CSLB"
+                >
+                  #825241 <span aria-hidden="true">↗</span>
+                </a>
+              </strong>
             </div>
             <div>
               <span className="proof-label">Capabilities</span>
@@ -339,8 +350,42 @@ export default function Home() {
                 <textarea name="message" rows={6} required />
               </label>
 
+              <div className="form-disclosure">
+                <p>
+                  We use the information you provide to respond to this inquiry.
+                  Submissions are processed by FormSubmit and delivered to Davco
+                  by email. Review our{" "}
+                  <a href="/privacy/" target="_blank" rel="noreferrer">
+                    Privacy Notice
+                  </a>
+                  .
+                  Please do not include payment information, government ID
+                  numbers, access codes, health information, or other sensitive
+                  information.
+                </p>
+              </div>
+
+              <label className="form-consent">
+                <input
+                  type="checkbox"
+                  name="contact_authorization"
+                  value="Authorized and privacy notice acknowledged"
+                  required
+                />
+                <span>
+                  I authorize Davco Construction to contact me about this request
+                  and acknowledge the{" "}
+                  <a href="/privacy/" target="_blank" rel="noreferrer">
+                    Privacy Notice
+                  </a>
+                  . I
+                  understand that submitting this form does not create a
+                  construction contract or reserve a project date. *
+                </span>
+              </label>
+
               <div className="form-submit-row">
-                <p>Please don&apos;t include payment or other sensitive information.</p>
+                <p>An inquiry is not a contract, price commitment, or schedule reservation.</p>
                 <button className="form-submit" type="submit">
                   Send project brief
                   <span aria-hidden="true">↗</span>
@@ -358,14 +403,18 @@ export default function Home() {
             <img src="/davco-logo.png" width="1080" height="715" alt="Davco Construction" />
           </a>
           <p>Residential and commercial construction built with care in Huntington Beach, California.</p>
-          <a href="https://www2.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=825241" target="_blank" rel="noreferrer">
+          <a href="https://cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=825241" target="_blank" rel="noreferrer">
             CSLB #825241 <span aria-hidden="true">↗</span>
           </a>
         </div>
         <div className="content-wrap footer-bottom">
           <span>© {new Date().getFullYear()} Davco Construction</span>
+          <div className="footer-legal" aria-label="Legal information">
+            <a href="/website-terms/">Website Terms</a>
+            <a href="/privacy/">Privacy</a>
+          </div>
           <a href="mailto:hello@davcoconstructionhb.com">hello@davcoconstructionhb.com</a>
-          <span>Licensed &amp; Bonded General Contractor</span>
+          <span>Licensed California General Contractor · CSLB #825241</span>
         </div>
       </footer>
 

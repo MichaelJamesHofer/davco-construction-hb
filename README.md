@@ -1,6 +1,6 @@
 # Davco Construction
 
-One-page website for Davco Construction, a licensed and bonded general contractor serving Huntington Beach and surrounding Orange County.
+One-page website for Davco Construction, a licensed California General Contractor (CSLB #825241) serving Huntington Beach and surrounding Orange County.
 
 ## Website
 
