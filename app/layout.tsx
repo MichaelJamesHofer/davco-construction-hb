@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Archivo, Oswald } from "next/font/google";
+import GoogleAnalytics from "./google-analytics";
 import "./globals.css";
 
 const archivo = Archivo({
@@ -12,6 +13,11 @@ const oswald = Oswald({
   subsets: ["latin"],
 });
 
+const googleSiteVerification =
+  process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+const googleAnalyticsMeasurementId =
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://davcoconstructionhb.com"),
   title: {
@@ -22,6 +28,20 @@ export const metadata: Metadata = {
     "Licensed California General Contractor, CSLB #825241, for residential and commercial construction, remodels, full builds, and concrete work throughout Orange County.",
   applicationName: "Davco Construction",
   alternates: { canonical: "/" },
+  verification: googleSiteVerification
+    ? { google: googleSiteVerification }
+    : undefined,
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   icons: {
     icon: "/favicon.png",
     shortcut: "/favicon.png",
@@ -60,6 +80,14 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${archivo.variable} ${oswald.variable}`}>
         {children}
+        <GoogleAnalytics
+          measurementId={
+            googleAnalyticsMeasurementId &&
+            /^G-[A-Z0-9]{6,}$/.test(googleAnalyticsMeasurementId)
+              ? googleAnalyticsMeasurementId
+              : undefined
+          }
+        />
       </body>
     </html>
   );

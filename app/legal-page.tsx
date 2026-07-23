@@ -7,6 +7,7 @@ type LegalPageProps = {
   summary: string;
   intro: ReactNode;
   children: ReactNode;
+  effectiveDate?: string;
 };
 
 export default function LegalPage({
@@ -15,6 +16,7 @@ export default function LegalPage({
   summary,
   intro,
   children,
+  effectiveDate = "July 22, 2026",
 }: LegalPageProps) {
   return (
     <div className="legal-page">
@@ -26,9 +28,9 @@ export default function LegalPage({
         <div className="content-wrap legal-header-inner">
           <Link className="legal-brand" href="/" aria-label="Davco Construction home">
             <img
-              src="/davco-logo.png"
-              width="1080"
-              height="715"
+              src="/davco-logo.webp"
+              width="480"
+              height="360"
               alt="Davco Construction"
             />
           </Link>
@@ -44,7 +46,7 @@ export default function LegalPage({
             <p className="eyebrow">{eyebrow}</p>
             <h1 id="legal-title">{title}</h1>
             <p className="legal-summary">{summary}</p>
-            <p className="legal-effective">Effective July 20, 2026</p>
+            <p className="legal-effective">Effective {effectiveDate}</p>
           </div>
         </section>
 
@@ -73,6 +75,13 @@ export default function LegalPage({
           <nav aria-label="Legal and contact links">
             <Link href="/website-terms/">Website Terms</Link>
             <Link href="/privacy/">Privacy</Link>
+            <button
+              className="footer-analytics"
+              type="button"
+              data-analytics-settings
+            >
+              Analytics choices
+            </button>
             <a href="mailto:hello@davcoconstructionhb.com">Contact</a>
           </nav>
         </div>

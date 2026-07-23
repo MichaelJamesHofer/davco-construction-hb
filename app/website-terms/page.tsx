@@ -117,10 +117,11 @@ export default function WebsiteTermsPage() {
         <h2 id="terms-third-party">6. Third-Party Services and Links</h2>
         <p>
           This static site is published through GitHub Pages. Project inquiry
-          forms are processed by FormSubmit and delivered to Davco by email. The
-          site may also link to CSLB or other independent websites. Those
-          providers operate under their own terms and privacy practices, and
-          Davco does not control their systems or content.
+          forms are processed by FormSubmit and delivered to Davco by email. If
+          a visitor accepts analytics, Google Analytics provides limited site
+          measurement. The site may also link to CSLB or other independent
+          websites. Those providers operate under their own terms and privacy
+          practices, and Davco does not control their systems or content.
         </p>
       </section>
 

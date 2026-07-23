@@ -13,7 +13,7 @@ export default function PrivacyPage() {
     <LegalPage
       eyebrow="Legal"
       title="Privacy Notice"
-      summary="This notice explains what information is involved when you visit this static website or contact Davco about a potential project."
+      summary="This notice explains what information is involved when you visit the site, choose analytics, or contact Davco about a potential project."
       intro={
         <>
           <strong>Privacy contact</strong>
@@ -66,9 +66,22 @@ export default function PrivacyPage() {
           and anti-spam signals before delivering a submission to Davco by
           email.
         </p>
+        <h3>Optional Google Analytics information</h3>
+        <p>
+          If you select <strong>Accept analytics</strong>, the site loads Google
+          Analytics 4. Google may then process a random browser identifier,
+          pages viewed, referral source, broad device and browser information,
+          approximate location derived from an IP address, and limited events
+          such as use of a phone, email, project-contact, or navigation link.
+          Davco does not send the contents of project forms, names, email
+          addresses, telephone numbers, project locations, or message text to
+          Google Analytics.
+        </p>
         <p className="legal-note">
-          Davco does not run website analytics or advertising trackers and does
-          not offer website accounts, an on-site customer database, or online
+          The Google tag stays off unless you accept analytics. Davco does not
+          use Google Analytics for advertising, link Google Ads, or enable
+          advertising personalization or Google Signals. The site does not
+          offer website accounts, an on-site customer database, or online
           payment processing.
         </p>
       </section>
@@ -80,6 +93,10 @@ export default function PrivacyPage() {
           <li>receive, evaluate, and respond to project inquiries;</li>
           <li>communicate about a requested estimate, site visit, or potential project;</li>
           <li>maintain business and correspondence records;</li>
+          <li>
+            with your consent, understand aggregate site use, improve the site,
+            and measure which contact paths are useful;
+          </li>
           <li>protect the site, email systems, Davco, and others from misuse or fraud;</li>
           <li>comply with legal, licensing, insurance, tax, and recordkeeping obligations; and</li>
           <li>establish, exercise, or defend legal claims.</li>
@@ -99,6 +116,10 @@ export default function PrivacyPage() {
           <li>
             service providers that host or secure the site, process the inquiry
             form, provide email or communications, or support Davco&apos;s business;
+          </li>
+          <li>
+            Google, only after analytics consent, to provide Google Analytics
+            measurement under Google&apos;s applicable service and privacy terms;
           </li>
           <li>
             professional advisers, insurers, regulators, law enforcement, or
@@ -128,6 +149,13 @@ export default function PrivacyPage() {
           technical logs or form-processing records under their own retention
           practices.
         </p>
+        <p>
+          When analytics is enabled, Davco intends to keep GA4 user- and
+          event-level reporting data for two months. Google may keep certain
+          aggregated, security, or system information under its own policies.
+          Browser cookies may remain until they expire or you withdraw consent
+          through the analytics choices control.
+        </p>
       </section>
 
       <section aria-labelledby="privacy-security">
@@ -146,13 +174,41 @@ export default function PrivacyPage() {
       <section aria-labelledby="privacy-cookies">
         <h2 id="privacy-cookies">7. Cookies and Browser Signals</h2>
         <p>
-          Davco does not intentionally place analytics or advertising cookies
-          on this website. Infrastructure or form providers may use cookies or
-          similar technology needed for security, delivery, or abuse prevention
-          under their own policies. Because Davco does not track visitors across
-          sites or sell or share personal information for behavioral
-          advertising, the site does not provide a separate Do Not Track or
-          Global Privacy Control opt-out mechanism.
+          Google Analytics loads only after you choose <strong>Accept
+          analytics</strong>. If accepted, Google may set first-party cookies
+          such as <code>_ga</code> and a property-specific <code>_ga_…</code>{" "}
+          cookie to distinguish browsers and sessions. The site stores your
+          analytics choice in browser storage so it can honor the choice on
+          later visits.
+        </p>
+        <p>
+          You may revisit or withdraw consent at any time using the Analytics
+          choices control in the site footer. Withdrawal changes the stored
+          choice, removes accessible Google Analytics cookies, and reloads the
+          page without the Google tag.
+          Infrastructure or form providers may still use technology needed for
+          security, delivery, or abuse prevention under their own policies.
+        </p>
+        <p>
+          Davco does not use analytics for cross-context behavioral advertising
+          and does not sell or share personal information for that purpose.
+          Learn more in the{" "}
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Google Privacy Policy
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            target="_blank"
+            rel="noreferrer"
+          >
+            how Google uses information from sites that use its services
+          </a>
+          .
         </p>
       </section>
 
@@ -199,7 +255,8 @@ export default function PrivacyPage() {
           Links to CSLB and other independent services are provided for
           convenience. Their privacy practices are governed by their own
           notices, not this one. Form submissions are processed by FormSubmit,
-          and the website is published through GitHub Pages.
+          the website is published through GitHub Pages, and Google Analytics
+          is used only after analytics consent.
         </p>
       </section>
 

@@ -10,7 +10,7 @@
     "build": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext build",
     "build:static": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext build && node scripts/export-static.mjs",
     "start": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext start",
-    "test": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext build && node scripts/export-static.mjs && node --test tests/rendered-html.test.mjs",
+    "test": "NEXT_PUBLIC_GA_MEASUREMENT_ID=G-TEST123456 NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=test-google-verification WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext build && node scripts/export-static.mjs && node --test tests/rendered-html.test.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate"
   },

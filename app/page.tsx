@@ -51,9 +51,9 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Davco Construction home" data-scroll-link>
           <img
-            src="/davco-logo.png"
-            width="1080"
-            height="715"
+            src="/davco-logo.webp"
+            width="480"
+            height="360"
             alt="Davco Construction"
           />
         </a>
@@ -400,7 +400,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="content-wrap footer-main">
           <a className="footer-brand" href="#top" aria-label="Back to top" data-scroll-link>
-            <img src="/davco-logo.png" width="1080" height="715" alt="Davco Construction" />
+            <img src="/davco-logo.webp" width="480" height="360" alt="Davco Construction" />
           </a>
           <p>Residential and commercial construction built with care in Huntington Beach, California.</p>
           <a href="https://cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=825241" target="_blank" rel="noreferrer">
@@ -412,6 +412,13 @@ export default function Home() {
           <div className="footer-legal" aria-label="Legal information">
             <a href="/website-terms/">Website Terms</a>
             <a href="/privacy/">Privacy</a>
+            <button
+              className="footer-analytics"
+              type="button"
+              data-analytics-settings
+            >
+              Analytics choices
+            </button>
           </div>
           <a href="mailto:hello@davcoconstructionhb.com">hello@davcoconstructionhb.com</a>
           <span>Licensed California General Contractor · CSLB #825241</span>
